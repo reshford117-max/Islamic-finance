@@ -1,7 +1,6 @@
 # Islom moliyasi — ilova
 
-Ilovaning to'liq nusxasi: `index.html` + rasmlar, PDF va videolar (`a/`, `sp/`, `ev/`, `nw/`).
+Ilovaning o'zi: `index.html` va interfeys rasmlari (`a/`, `ev/`, `nw/`).
+PDF kitoblar va slaydlar bu nusxaga kiritilmagan — ular claude.ai dagi asl ilovada.
 
 Ochish: https://islamic-finance-green.vercel.app/ilova/
-
-Eslatma: 4 MB dan katta 15 ta fayl (9 video, 6 PDF) bu nusxaga kirmagan — ular faqat claude.ai dagi asl ilovada ochiladi.
