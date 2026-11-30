@@ -1,7 +1,7 @@
 /*
- * Mizon — YouTube videolari moduli
+ * «Islom moliyasi» — YouTube videolari moduli (eski manzil; yangisi: /app/islom-moliyasi-videos.js)
  * Ilovaga ulash: ilova HTML faylining eng oxiriga (</body> dan oldin) shu qatorni qo'shing:
- *   <script src="https://SIZNING-SAYT.vercel.app/app/mizon-videos.js"></script>
+ *   <script src="https://islamic-finance-green.vercel.app/app/islom-moliyasi-videos.js"></script>
  * Videolar admin panelda (/admin) qo'shiladi va ilovaning "Videolar" bo'limida chiqadi.
  */
 (function () {

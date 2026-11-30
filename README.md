@@ -2,11 +2,11 @@
 
 | Manzil | Nima |
 |---|---|
-| `/` | Mizon sayti (o‘zgarmagan) |
+| `/` | «Islom moliyasi» sayti |
 | `/admin` | Admin kirish sahifasi (parol) |
 | `/admin/panel` | Admin panel — YouTube videolarini qo‘shish, tahrirlash, o‘chirish, tartiblash |
 | `/api/videos` | Videolar ro‘yxati (ilova shu yerdan oladi) |
-| `/app/mizon-videos.js` | Ilovaga ulanadigan video moduli |
+| `/app/islom-moliyasi-videos.js` | Ilovaga ulanadigan video moduli (eski nomi `/app/mizon-videos.js` ham ishlaydi) |
 
 ## 1. GitHub’ga yuklash
 
@@ -24,15 +24,15 @@ Shu papkadagi barcha fayllarni `reshford117-max/Islamic-finance` repozitoriyasig
 
 ## 3. Admin panel
 
-`https://SIZNING-SAYT.vercel.app/admin` → parolni kiriting →
+`https://islamic-finance-green.vercel.app/admin` → parolni kiriting →
 YouTube havolasini qo‘ying → bo‘lim va mavzuni tanlang → **Videoni qo‘shish**.
 
 ## 4. Ilovaga ulash
 
-Mizon ilovasining HTML faylida eng oxirgi `</body>` dan oldin bitta qator qo‘shing:
+«Islom moliyasi» ilovasining HTML faylida eng oxirgi `</body>` dan oldin bitta qator qo‘shing:
 
 ```html
-<script src="https://SIZNING-SAYT.vercel.app/app/mizon-videos.js"></script>
+<script src="https://islamic-finance-green.vercel.app/app/islom-moliyasi-videos.js"></script>
 ```
 
 Shundan keyin ilovaning **Menyu → Videolar** va **Video darslar** bo‘limlarida faqat admin panelda qo‘shilgan

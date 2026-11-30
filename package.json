@@ -1,6 +1,6 @@
 {
-  "name": "mizon",
+  "name": "islom-moliyasi",
   "private": true,
-  "description": "Mizon — sayt, admin panel va ilova uchun videolar API",
+  "description": "«Islom moliyasi» — sayt, admin panel va ilova uchun videolar API",
   "engines": { "node": ">=18" }
 }
