@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 605" width="720" height="1210" font-family="Onest, Manrope, Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+<marker id="h8A6A1F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A6A1F"></path></marker>
+<marker id="t8A6A1F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#8A6A1F"></path></marker>
+<marker id="h0E4F40" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E4F40"></path></marker>
+<marker id="t0E4F40" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#0E4F40"></path></marker>
+<marker id="h1D4E89" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D4E89"></path></marker>
+<marker id="t1D4E89" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#1D4E89"></path></marker>
+<marker id="h5B4A8B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B4A8B"></path></marker>
+<marker id="t5B4A8B" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#5B4A8B"></path></marker>
+</defs>
+<rect width="360" height="605" rx="14" fill="#FBFCFB"></rect>
+<text x="180.0" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0E4F40">Kamayuvchi musharaka</text>
+<line x1="77.3" y1="82" x2="77.3" y2="451" stroke="#0E4F40" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<rect x="28.9" y="44" width="96.7" height="34" rx="9" fill="#0E4F40"></rect>
+<text x="77.3" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Tashkilot</text>
+<line x1="180.0" y1="82" x2="180.0" y2="451" stroke="#5B4A8B" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<rect x="131.7" y="44" width="96.7" height="34" rx="9" fill="#5B4A8B"></rect>
+<text x="180.0" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Umumiy aktiv</text>
+<line x1="282.7" y1="82" x2="282.7" y2="451" stroke="#1D4E89" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<rect x="234.3" y="44" width="96.7" height="34" rx="9" fill="#1D4E89"></rect>
+<text x="282.7" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Mijoz</text>
+<text x="180.0" y="108.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Musharaka shartnomasi</text>
+<line x1="84.3" y1="126" x2="275.7" y2="126" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)" marker-start="url(#t0E4F40)"></line>
+<circle cx="77.3" cy="126" r="10" fill="#0E4F40"></circle><text x="77.3" y="130" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">1</text>
+<text x="180.0" y="159.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">To‘lov (ijara) shartnomasi</text>
+<line x1="84.3" y1="177" x2="275.7" y2="177" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)" marker-start="url(#t0E4F40)"></line>
+<circle cx="77.3" cy="177" r="10" fill="#0E4F40"></circle><text x="77.3" y="181" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">2</text>
+<text x="180.0" y="210.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Ulushlarni sotib olish va’dasi</text>
+<line x1="277.7" y1="228" x2="84.3" y2="228" stroke="#1D4E89" stroke-width="2.2" marker-end="url(#h1D4E89)"></line>
+<circle cx="282.7" cy="228" r="10" fill="#1D4E89"></circle><text x="282.7" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">3</text>
+<text x="128.7" y="261.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Kapital ulushi</text>
+<text x="128.7" y="276.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="400">masalan, 80%</text>
+<line x1="82.3" y1="294" x2="173.0" y2="294" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)"></line>
+<circle cx="77.3" cy="294" r="10" fill="#0E4F40"></circle><text x="77.3" y="298" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">4</text>
+<text x="231.3" y="327.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Kapital ulushi</text>
+<text x="231.3" y="342.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="400">masalan, 20%</text>
+<line x1="277.7" y1="360" x2="187.0" y2="360" stroke="#1D4E89" stroke-width="2.2" marker-end="url(#h1D4E89)"></line>
+<circle cx="282.7" cy="360" r="10" fill="#1D4E89"></circle><text x="282.7" y="364" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">4</text>
+<text x="180.0" y="393.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Har davr: ijara + bitta birlik narxi</text>
+<text x="180.0" y="408.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="400">to‘lov asta-sekin kamayadi</text>
+<line x1="277.7" y1="426" x2="84.3" y2="426" stroke="#1D4E89" stroke-width="2.2" marker-end="url(#h1D4E89)"></line>
+<circle cx="282.7" cy="426" r="10" fill="#1D4E89"></circle><text x="282.7" y="430" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">5</text>
+<text x="180.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2d28">Egalik ulushi qanday o‘zgaradi</text>
+<text x="84" y="494" text-anchor="end" font-size="11" fill="#1f2d28">Boshida</text><rect x="92" y="481" width="230" height="18" rx="5" fill="#1D4E89"></rect><rect x="92" y="481" width="184.0" height="18" rx="5" fill="#0E4F40"></rect><text x="98" y="494" font-size="10.5" font-weight="700" fill="#fff">80%</text><text x="316" y="494" text-anchor="end" font-size="10.5" font-weight="700" fill="#fff">20%</text>
+<text x="84" y="522" text-anchor="end" font-size="11" fill="#1f2d28">O‘rtada</text><rect x="92" y="509" width="230" height="18" rx="5" fill="#1D4E89"></rect><rect x="92" y="509" width="92.0" height="18" rx="5" fill="#0E4F40"></rect><text x="98" y="522" font-size="10.5" font-weight="700" fill="#fff">40%</text><text x="316" y="522" text-anchor="end" font-size="10.5" font-weight="700" fill="#fff">60%</text>
+<text x="84" y="550" text-anchor="end" font-size="11" fill="#1f2d28">Oxirida</text><rect x="92" y="537" width="230" height="18" rx="5" fill="#1D4E89"></rect><text x="316" y="550" text-anchor="end" font-size="10.5" font-weight="700" fill="#fff">100%</text>
+<rect x="92" y="569" width="10" height="10" rx="2" fill="#0E4F40"></rect><text x="106" y="578" font-size="10.5" fill="#1f2d28">Tashkilot</text><rect x="182" y="569" width="10" height="10" rx="2" fill="#1D4E89"></rect><text x="196" y="578" font-size="10.5" fill="#1f2d28">Mijoz</text>
+</svg>

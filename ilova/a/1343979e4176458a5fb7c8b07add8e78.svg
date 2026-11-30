@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 403" width="720" height="806" font-family="Onest, Manrope, Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+<marker id="h8A6A1F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A6A1F"></path></marker>
+<marker id="t8A6A1F" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#8A6A1F"></path></marker>
+<marker id="h0E4F40" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E4F40"></path></marker>
+<marker id="t0E4F40" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#0E4F40"></path></marker>
+<marker id="h1D4E89" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D4E89"></path></marker>
+<marker id="t1D4E89" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#1D4E89"></path></marker>
+<marker id="h5B4A8B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B4A8B"></path></marker>
+<marker id="t5B4A8B" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#5B4A8B"></path></marker>
+</defs>
+<rect width="360" height="403" rx="14" fill="#FBFCFB"></rect>
+<text x="180.0" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0E4F40">Qard hasan jarayoni</text>
+<line x1="103.0" y1="82" x2="103.0" y2="385" stroke="#1D4E89" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<rect x="51.0" y="44" width="104.0" height="34" rx="9" fill="#1D4E89"></rect>
+<text x="103.0" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Mijoz</text>
+<line x1="257.0" y1="82" x2="257.0" y2="385" stroke="#0E4F40" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<rect x="205.0" y="44" width="104.0" height="34" rx="9" fill="#0E4F40"></rect>
+<text x="257.0" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Tashkilot</text>
+<text x="180.0" y="108.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Ariza</text>
+<text x="180.0" y="123.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="400">loyiha tavsifi</text>
+<line x1="108.0" y1="141" x2="250.0" y2="141" stroke="#1D4E89" stroke-width="2.2" marker-end="url(#h1D4E89)"></line>
+<circle cx="103.0" cy="141" r="10" fill="#1D4E89"></circle><text x="103.0" y="145" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">1</text>
+<text x="180.0" y="174.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Qard hasan tasdiqlanadi</text>
+<line x1="252.0" y1="192" x2="110.0" y2="192" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)"></line>
+<circle cx="257.0" cy="192" r="10" fill="#0E4F40"></circle><text x="257.0" y="196" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">2</text>
+<text x="180.0" y="225.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Qard hasan shartnomasi</text>
+<line x1="110.0" y1="243" x2="250.0" y2="243" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)" marker-start="url(#t0E4F40)"></line>
+<circle cx="103.0" cy="243" r="10" fill="#0E4F40"></circle><text x="103.0" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">3</text>
+<text x="180.0" y="276.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Mablag‘ beriladi</text>
+<line x1="252.0" y1="294" x2="110.0" y2="294" stroke="#0E4F40" stroke-width="2.2" marker-end="url(#h0E4F40)"></line>
+<circle cx="257.0" cy="294" r="10" fill="#0E4F40"></circle><text x="257.0" y="298" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">4</text>
+<text x="180.0" y="327.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="600">Qarz qaytariladi</text>
+<text x="180.0" y="342.0" text-anchor="middle" font-size="11.5" fill="#1f2d28" stroke="#FBFCFB" stroke-width="4" paint-order="stroke" stroke-linejoin="round" font-weight="400">+ faqat haqiqiy xizmat xarajati</text>
+<line x1="108.0" y1="360" x2="250.0" y2="360" stroke="#1D4E89" stroke-width="2.2" marker-end="url(#h1D4E89)"></line>
+<circle cx="103.0" cy="360" r="10" fill="#1D4E89"></circle><text x="103.0" y="364" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">5</text>
+</svg>
