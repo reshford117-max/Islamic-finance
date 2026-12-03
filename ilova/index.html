@@ -10178,10 +10178,6 @@ KQ_T.push.apply(KQ_T, [{"n": "Jahon iqtisodiyoti — 1-qism", "s": "eco", "ch": 
   function view(){
     var h = backBar(tr(["Kurslar","Курсы","Courses"]));
     h += '<div class="kshero"><span class="kslk">' + BIG + '</span><h2>' + tr(["Kurslar tez orada","Курсы скоро","Courses coming soon"]) + '</h2><p>' + tr(["Islom moliyasi va iqtisodiyot bo‘yicha video darslar, topshiriqlar va testlar tayyorlanmoqda.","Готовятся видеоуроки, задания и тесты по исламским финансам и экономике.","Video lessons, tasks and tests on Islamic finance and economics are being prepared."]) + '</p></div>';
-    h += '<div class="label">' + tr(["Tayyorlanayotgan kurslar","Готовящиеся курсы","Upcoming courses"]) + '</div>';
-    h += C.map(function(c){ var g = c[2].split(',');
-      return '<div class="kscard" aria-disabled="true"><span class="ksic" style="background:linear-gradient(145deg,' + g[0] + ',' + g[1] + ')">' + ico('grad', 22) + '</span><span class="kst"><b>' + tr(c[0]) + '</b><small>' + tr(c[1]) + '</small></span><span class="kssoon">' + LOCK + '<em>' + tr(["Tez orada","Скоро","Soon"]) + '</em></span></div>';
-    }).join('');
     return h;
   }
   var _sv = savedView; savedView = function(){ return state.view === 'kurs' ? view() : _sv(); };
