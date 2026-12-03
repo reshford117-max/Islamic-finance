@@ -10127,7 +10127,7 @@ KQ_T.push.apply(KQ_T, [{"n": "Jahon iqtisodiyoti — 1-qism", "s": "eco", "ch": 
   function ini(n){ return n.replace(/^(Mufti|Muftiy)\s+/,'').split(/\s+/).slice(0,2).map(function(w){ return w.charAt(0); }).join('').toUpperCase(); }
   function av(m, b){
     if (m[5]) return m[5];
-    var s = '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + b.col + '"/><stop offset="1" stop-color="#1C7A5C"/></linearGradient></defs><rect width="120" height="120" fill="url(#g)"/><text x="60" y="73" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="42" font-weight="700" fill="#fff">' + ini(m[0]) + '</text></svg>';
+    var s = '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F1EC"/><stop offset="1" stop-color="#CFE3D8"/></linearGradient></defs><rect width="120" height="120" fill="url(#g)"/><circle cx="60" cy="47" r="21" fill="#7FA893"/><path d="M20 118c3-26 20-40 40-40s37 14 40 40z" fill="#7FA893"/></svg>';
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
   }
   function view(){
@@ -10140,7 +10140,7 @@ KQ_T.push.apply(KQ_T, [{"n": "Jahon iqtisodiyoti — 1-qism", "s": "eco", "ch": 
       h += '<details class="ikm"' + (i === 0 ? ' open' : '') + '><summary><img src="' + av(m, b) + '" alt=""><span class="ikt"><b>' + m[0] + '</b><em>' + tr(m[1]) + '</em></span><span class="ikc">' + ico('chev', 16) + '</span></summary>' +
         '<div class="ikb"><div class="ikchips"><span>' + tr(m[2]) + '</span><span>' + tr(m[3]) + '</span></div><p>' + tr(m[4]) + '</p></div></details>';
     });
-    if (b.m.some(function(m){ return !m[5]; })) h += '<div class="note">' + tr(["Rasmi hali e’lon qilinmagan a’zolar bosh harflar bilan ko‘rsatilgan.","Члены без опубликованных фото показаны инициалами.","Members without published photos are shown by initials."]) + '</div>';
+    if (b.m.some(function(m){ return !m[5]; })) h += '<div class="note">' + tr(["Rasmi hali e’lon qilinmagan a’zolar umumiy belgi bilan ko‘rsatilgan.","Члены без опубликованных фото показаны общим значком.","Members without published photos are shown with a placeholder icon."]) + '</div>';
     return h;
   }
   var st = document.createElement('style');
